@@ -32,8 +32,11 @@ a{color:#D6127F;text-decoration:none}a:hover{color:#A80E63}
 .step:hover .stepc{transform:scale(1.14);box-shadow:0 14px 30px rgba(214,18,127,0.35)}
 .val .valc{transition:transform .3s cubic-bezier(.2,.7,.2,1.4),background .3s ease,box-shadow .3s ease}.val .valc svg{transition:transform .4s ease}.val>span:last-child{transition:transform .3s ease}
 .val:hover .valc{transform:scale(1.12);background:#F9D0E3;box-shadow:0 12px 26px rgba(214,18,127,0.22)}.val:hover .valc svg{transform:rotate(-8deg)}.val:hover>span:last-child{transform:scale(1.05)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bpill{animation:bob 4s ease-in-out infinite;transition:background .25s,color .25s,box-shadow .25s}.bpill svg{transition:transform .25s}
+.bpill:hover{animation-play-state:paused;background:var(--c)!important;color:#fff!important;box-shadow:0 14px 30px rgba(11,31,92,0.18)!important}.bpill:hover svg{transform:translateY(3px)}
 .step h3,.step p{transition:transform .3s ease}.step:hover h3,.step:hover p{transform:scale(1.04)}
-@media (prefers-reduced-motion: reduce){.flow{animation:none}}
+@media (prefers-reduced-motion: reduce){.flow,.bpill{animation:none}}
 </style>
 
 <style>html{scroll-behavior:smooth}@media(max-width:820px){.wrap{padding:0 20px!important}h1{font-size:36px!important}h2{font-size:32px!important}[style*="repeat(5, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;row-gap:28px!important}.rv[style*="margin-top: 64px"]{margin-top:0!important}article{padding:28px!important}}</style>
@@ -142,10 +145,10 @@ a{color:#D6127F;text-decoration:none}a:hover{color:#A80E63}
 <div class="wrap" style="padding-top: 96px; padding-bottom: 104px">
 <h2 class="rv" style="margin: 0; font: 800 42px/1.15 Montserrat, sans-serif; text-align: center">Nuestro <span class="cur">portafolio</span></h2>
 <p style="margin: 16px auto 0; max-width: 600px; text-align: center; font-size: 17px; line-height: 1.6; color: #1F2A55">Tres marcas, soluciones de higiene y cuidado para cada etapa de la vida.</p>
-<nav aria-label="Marcas" style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 28px">
-<a href="#duffy" style="padding: 12px 24px; border-radius: 999px; background: #FFF1E4; color: #C9561A; font: 600 15px Inter, sans-serif">Duffy · Bebés</a>
-<a href="#promise" style="padding: 12px 24px; border-radius: 999px; background: #EAF0FB; color: #1F4FB5; font: 600 15px Inter, sans-serif">Promise · Adultos</a>
-<a href="#lalas" style="padding: 12px 24px; border-radius: 999px; background: #F3EAFB; color: #5B2A8C; font: 600 15px Inter, sans-serif">Lalas · Femenino</a>
+<nav aria-label="Marcas" style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-top: 32px">
+<a href="#duffy" class="bpill" style="--c: #C9561A; animation-delay: 0s; display: inline-flex; align-items: center; gap: 12px; padding: 10px 22px 10px 10px; border-radius: 999px; background: #FFE9D6; border: 2px solid #C9561A; color: #C9561A; font: 700 16px Montserrat, sans-serif; box-shadow: 0 8px 20px rgba(11,31,92,0.08)"><span style="width: 52px; height: 40px; border-radius: 999px; background: #fff; display: flex; align-items: center; justify-content: center"><img src="img/f2a25f939b.jpg" alt="" style="width: 44px; height: 32px; object-fit: contain"></span>Bebés<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
+<a href="#promise" class="bpill" style="--c: #1F4FB5; animation-delay: -1.3s; display: inline-flex; align-items: center; gap: 12px; padding: 10px 22px 10px 10px; border-radius: 999px; background: #E2EAFA; border: 2px solid #1F4FB5; color: #1F4FB5; font: 700 16px Montserrat, sans-serif; box-shadow: 0 8px 20px rgba(11,31,92,0.08)"><span style="width: 52px; height: 40px; border-radius: 999px; background: #fff; display: flex; align-items: center; justify-content: center"><img src="img/c843855711.jpg" alt="" style="width: 44px; height: 32px; object-fit: contain"></span>Adultos<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
+<a href="#lalas" class="bpill" style="--c: #6A2FA0; animation-delay: -2.6s; display: inline-flex; align-items: center; gap: 12px; padding: 10px 22px 10px 10px; border-radius: 999px; background: #EEE0FA; border: 2px solid #6A2FA0; color: #6A2FA0; font: 700 16px Montserrat, sans-serif; box-shadow: 0 8px 20px rgba(11,31,92,0.08)"><span style="width: 52px; height: 40px; border-radius: 999px; background: #fff; display: flex; align-items: center; justify-content: center"><img src="img/2dee0f7335.jpg" alt="" style="width: 44px; height: 32px; object-fit: contain"></span>Femenino<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
 </nav>
 <div style="display: flex; flex-direction: column; gap: 40px; margin-top: 56px">
 
